@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT license">
   <img src="https://img.shields.io/badge/platform-Windows-0A84FF?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
   <img src="https://img.shields.io/badge/platform-Linux%20%7C%20SteamOS-555555?style=for-the-badge&logo=linux&logoColor=white" alt="Linux / SteamOS">
   <img src="https://img.shields.io/badge/harness-any-8A2BE2?style=for-the-badge" alt="Any harness">
-  <img src="https://img.shields.io/badge/runtime%20files-16-6e7781?style=for-the-badge" alt="16 runtime files">
 </p>
 
 <p align="center">
