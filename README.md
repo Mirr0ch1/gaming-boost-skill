@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/plugins-4-8A2BE2?style=for-the-badge" alt="4 plugins">
   <img src="https://img.shields.io/badge/scripts-8-6e7781?style=for-the-badge" alt="8 scripts">
   <img src="https://img.shields.io/badge/references-7-6e7781?style=for-the-badge" alt="7 references">
+  <img src="https://img.shields.io/badge/runtime%20files-16-6e7781?style=for-the-badge" alt="16 runtime files">
   <img src="https://img.shields.io/badge/verify-V0%20%7C%20V1%20%7C%20V2-2ea44f?style=for-the-badge" alt="Verify levels">
 </p>
 
@@ -42,6 +43,16 @@
 
 - **不承诺帧数。** 排序只用官方文档写明的能力上限与社区兼容报告；插帧抬的是显示帧率而不是 base FPS，两者不混。
 - **不写死易变事实。** 版本、每游戏可用的文件名、支持的显卡边界、菜单键、官方对反作弊的立场——这些全部是运行时必须联网核实的检索任务；文档里任何文字都只是检索起点，冲突时以现场官方信息为准。
+
+## 部署（for agent）
+
+把下面这段话发给你的 agent 即可，任何支持 skills 的 harness 都适用：
+
+```
+阅读 https://github.com/Mirr0ch1/gaming-boost-skill 的 Skill，并安装到本机。
+```
+
+需要整目录安装（`SKILL.md` + `references/` + `scripts/`），单独一个 `SKILL.md` 不够用。装完可以让它确认能解析到 `gaming-boost-skill`，并保持 `scripts/*.sh` 的可执行位。
 
 ## 它怎么工作
 
@@ -77,16 +88,6 @@ agent 跑在目标机上就直接执行；够不到目标机就通过 ssh；再�
 - 只从官方仓库 Releases 或官方 Nexus 页下载；拒绝第三方 manager、client、一键包与假冒官网；有校验和必校验。
 - 不覆盖游戏或他人 mod 的 DLL；`dxgi.dll` 这类抢手文件名冲突时，换名、侧载，或问玩家。
 - 全程可回滚：清单记录每个新增、替换、改名的文件与配置改动，卸载是一条命令。
-
-## 部署（for agent）
-
-把下面这段话发给你的 agent 即可，任何支持 skills 的 harness 都适用：
-
-```
-阅读 https://github.com/Mirr0ch1/gaming-boost-skill 的 Skill，并安装到本机。
-```
-
-需要整目录安装（`SKILL.md` + `references/` + `scripts/`），单独一个 `SKILL.md` 不够用。装完可以让它确认能解析到 `gaming-boost-skill`，并保持 `scripts/*.sh` 的可执行位。
 
 ## 目录
 
